@@ -1,4 +1,4 @@
-export default {
+ {
   name: 'sendMessage',
   label: 'Send Message',
   description: 'Telegram pe message bhejo - Script, Status, Idea ke liye',
