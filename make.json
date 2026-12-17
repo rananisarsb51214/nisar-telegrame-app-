@@ -1,0 +1,10 @@
+{
+  "name": "nisar-telegram-app",
+  "label": "NISAR AI STUDIO - Telegram",
+  "version": "1.0.0",
+  "visibility": "private",
+  "connection": "src/connection.js",
+  "modules": [
+    "src/modules/sendMessage.js"
+  ]
+}
